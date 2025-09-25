@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sneha P S — Portfolio</title>
+  <meta name="description" content="Portfolio of Sneha P S — web developer & student" />
+  <style>
+    /* ========== Variables & Reset ========== */
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#6ee7b7; /* mint */
+      --glass: rgba(255,255,255,0.04);
+      --max-width:1100px;
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      background: radial-gradient(1000px 400px at 10% 10%, #071028 0%, transparent 10%),
+                  linear-gradient(180deg,#071024 0%, var(--bg) 50%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:32px 16px;
+      display:flex;
+      justify-content:center;
+      font-size:16px;
+    }
+    .wrap{width:100%;max-width:var(--max-width)}
+
+    /* ========== Header ========== */
+    header{
+      display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:56px;height:56px;background:linear-gradient(135deg,var(--accent),#60a5fa);
+      border-radius:12px;display:grid;place-items:center;font-weight:700;color:#023;
+      box-shadow:0 6px 18px rgba(8,15,25,0.6);
+    }
+    .brand h1{font-size:18px;letter-spacing:0.4px}
+    nav{display:flex;gap:14px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px}
+    nav a:hover{background:var(--glass);color:#fff}
+
+    /* ========== Hero ========== */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-bottom:28px}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+          border-radius:var(--radius);padding:20px;box-shadow:0 6px 30px rgba(2,6,23,0.7)}
+
+    .intro h2{font-size:28px;margin-bottom:8px}
+    .intro p{color:var(--muted);margin-bottom:14px}
+    .cta{display:flex;gap:12px}
+    .btn{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;color:#eaf7f0;text-decoration:none}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),#60a5fa);color:#022}
+
+    .profile{display:flex;flex-direction:column;align-items:center;gap:12px;padding:24px;text-align:center}
+    .avatar{width:160px;height:160px;border-radius:20px;background:linear-gradient(135deg,#7dd3fc,#60a5fa);display:grid;place-items:center;font-size:48px;font-weight:700;color:#012}
+    .tag{color:var(--muted);font-size:14px}
+
+    /* ========== Main area ========== */
+    .grid-2{display:grid;grid-template-columns:1fr 380px;gap:28px}
+    @media (max-width:1100px){.grid-2{grid-template-columns:1fr}}
+
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    @media (max-width:720px){.projects{grid-template-columns:1fr}}
+
+    .proj-card{background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .proj-card h3{margin-bottom:6px}
+    .proj-card p{color:var(--muted);font-size:14px;margin-bottom:8px}
+    .tech{font-size:13px;color:var(--muted)}
+
+    .skills{display:flex;flex-direction:column;gap:10px}
+    .skill{display:flex;justify-content:space-between;align-items:center}
+    .bar{flex:1;height:10px;background:rgba(255,255,255,0.04);border-radius:999px;margin-left:10px;overflow:hidden}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#60a5fa)}
+
+    /* ========== Contact ========== */
+    .contact form{display:flex;flex-direction:column;gap:10px}
+    .contact input,.contact textarea{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:8px;color:inherit}
+    .contact textarea{min-height:120px}
+
+    /* ========== Footer ========== */
+    footer{margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .row{display:flex;gap:12px;align-items:center}
+    .tag-badge{background:rgba(255,255,255,0.02);padding:6px 10px;border-radius:999px;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">SP</div>
+        <div>
+          <h1>Sneha P S</h1>
+          <div class="muted">B.Tech CSE — Web Developer & ML enthusiast</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card intro">
+        <h2>Hello — I'm Sneha</h2>
+        <p>I build web apps and experiment with computer vision & ML. Currently working on AR-assisted emergency systems and image-based skin analysis.</p>
+        <div class="row cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+          <a class="btn" href="#" onclick="alert('Replace with your resume link')">Download CV</a>
+        </div>
+
+        <hr style="margin:14px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+        <div class="row">
+          <div class="tag-badge">Open to internships</div>
+          <div class="muted">Based in India</div>
+        </div>
+      </div>
+
+      <aside class="card profile">
+        <div class="avatar">S</div>
+        <div style="font-weight:600">Sneha P S</div>
+        <div class="tag">Frontend • Python • Computer Vision</div>
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <a class="btn" href="#" onclick="alert('Replace with LinkedIn')">LinkedIn</a>
+          <a class="btn" href="#" onclick="alert('Replace with GitHub')">GitHub</a>
+        </div>
+      </aside>
+    </section>
+
+    <main class="grid-2">
+      <section>
+        <div id="projects" class="card" style="margin-bottom:16px">
+          <h2 style="margin-bottom:8px">Selected Projects</h2>
+          <div class="projects">
+            <article class="proj-card">
+              <h3>Skin Aura</h3>
+              <p class="muted">Skin type identification and ingredient/diet recommendation system using OpenCV & TensorFlow.</p>
+              <div class="tech">Flask • OpenCV • TensorFlow • Gradio</div>
+            </article>
+
+            <article class="proj-card">
+              <h3>EDIP — Enhancing Hyperspectral Images</h3>
+              <p class="muted">Deep Image Prior (DIP) based approach for enhancing hyperspectral images without supervised training.</p>
+              <div class="tech">Python • PyTorch • DIP • Hyperspectral Imaging</div>
+            </article>
+          </div>
+        </div>
+
+        <div id="about" class="card">
+          <h2 style="margin-bottom:8px">About me</h2>
+          <p class="muted">I'm a final-year Computer Science student specializing in Business Systems. I enjoy building prototypes that combine frontend, ML, and practical domain knowledge. I focus on clean interfaces, reproducible research, and robust prototypes.</p>
+
+          <div style="margin-top:14px">
+            <h3 style="margin-bottom:6px">Education</h3>
+            <p class="muted">B.Tech — Computer Science & Engineering (Business Systems)</p>
+          </div>
+        </div>
+      </section>
+
+      <aside>
+        <div id="skills" class="card skills">
+          <h3>Skills</h3>
+          <div class="skill"><div>HTML & CSS</div><div class="bar" style="width:120px"><i style="width:95%"></i></div></div>
+          <div class="skill"><div>JavaScript</div><div class="bar" style="width:120px"><i style="width:70%"></i></div></div>
+          <div class="skill"><div>Python & ML</div><div class="bar" style="width:120px"><i style="width:82%"></i></div></div>
+          <div class="skill"><div>OpenCV / Computer Vision</div><div class="bar" style="width:120px"><i style="width:78%"></i></div></div>
+          <div class="skill"><div>Unity / AR</div><div class="bar" style="width:120px"><i style="width:60%"></i></div></div>
+        </div>
+
+        <div id="contact" class="card contact" style="margin-top:16px">
+          <h3>Contact</h3>
+          <form onsubmit="event.preventDefault();alert('Replace this with your email sending code or mailto link');">
+            <input placeholder="Your name" required />
+            <input placeholder="Your email" type="email" required />
+            <textarea placeholder="Message" required></textarea>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <button class="btn primary" type="submit">Send</button>
+              <a class="btn" href="#">Email: snehaancy107@gmail.com</a>
+            </div>
+          </form>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="muted">© 2025 Sneha P S — Built with ❤️ • Edit this file to personalise</div>
+    </footer>
+  </div>
+</body>
+</html>
